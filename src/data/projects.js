@@ -13,8 +13,8 @@ export const projects = [
     description:
       "Loja online completa com carrinho, checkout e integração de pagamentos.",
     technologies: ["TypeScript", "Supabase", "Tailwind CSS","Css","React","JavaScript","HTML"],
-    link: "https://github.com/",
-    demo: "https://vercel.com/",
+    link: "https://github.com/TaisonSantos/E-commerce",
+    demo: "https://ecomerce.tailson.dev/",
   },
   {
     title: "Gerador de Imagens com IA",
