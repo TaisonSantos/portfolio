@@ -12,7 +12,7 @@ export const projects = [
     title: "Plataforma de E-commerce",
     description:
       "Loja online completa com carrinho, checkout e integração de pagamentos.",
-    technologies: ["React", "Node.js", "MongoDB", "Stripe"],
+    technologies: ["TypeScript", "Supabase", "Tailwind CSS","Css","React","JavaScript","HTML"],
     link: "https://github.com/",
     demo: "https://vercel.com/",
   },
